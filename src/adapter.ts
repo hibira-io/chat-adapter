@@ -47,7 +47,7 @@ type ResolvedConfig = Omit<HibiraAdapterConfig, "apiKey" | "webhookSecret"> & {
 };
 
 /**
- * Chat SDK adapter for Hibira Live Chat (https://chat.hibira.io). Each
+ * Chat SDK adapter for Hibira Live Chat (https://hibira.io/live-chat). Each
  * Live Chat conversation is one Chat SDK thread, and a direct message:
  * visitors from the website widget, LINE and email all arrive the same way.
  */

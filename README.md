@@ -1,6 +1,6 @@
 # @hibira-io/chat-adapter
 
-The [Hibira Live Chat](https://chat.hibira.io) adapter for [Chat SDK](https://chat-sdk.dev). Run the bot you already have on Slack, Teams or Discord on your website's chat too, and hand a conversation to your team when the bot can't help.
+The [Hibira Live Chat](https://hibira.io/live-chat) adapter for [Chat SDK](https://chat-sdk.dev). Run the bot you already have on Slack, Teams or Discord on your website's chat too, and hand a conversation to your team when the bot can't help.
 
 - **One bot for every visitor.** Visitors who write from the website widget, LINE or email all come in as Chat SDK direct messages, and your replies go back the same way.
 - **Handoff built in.** `adapter.handoff(thread)` puts the chat in your team's inbox, and `onEvent` tells you when an agent takes it, so the bot can step back.
@@ -150,7 +150,7 @@ Messages from the visitor reach your handlers. Internal notes, the bot's own rep
 
 ## Links
 
-- [Live Chat REST API and webhooks](https://chat.hibira.io/docs)
+- [Live Chat REST API and webhooks](https://hibira.io/live-chat/docs)
 - [Chat SDK docs](https://chat-sdk.dev/docs)
 - [Hibira](https://hibira.io)
 
